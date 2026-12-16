@@ -90,4 +90,4 @@ boundary between implemented code, static validation and AWS deployment evidence
 
 ## Author
 
-Tran Phu Hung (hungtp-runner) — transitioning from SysAdmin to DevOps Engineer.
+Tran Phu Hung · [hungtp-runner](https://github.com/hungtp-runner)
